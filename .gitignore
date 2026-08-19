@@ -1,0 +1,33 @@
+# Node modules
+/node_modules/
+
+/dist
+
+/dist-dev
+
+/dev-dist
+
+# Log files
+*.log
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+merge-nana.sh
+merge-rifki.sh
+
+# IDE and Editor settings
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# npm package lock
+package-lock.json
+yarn.lock
+
+# Other
+/.turbo/

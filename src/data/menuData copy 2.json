@@ -1,0 +1,26 @@
+[
+  {
+    "header": "Dashboard",
+    "items": [
+      {
+        "text": "Dashboard",
+        "icon": "bx bx-home",
+        "available": true,
+        "link": "/1/dashboard",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Master Data",
+    "items": [
+      {
+        "text": "Jenis Armada",
+        "icon": "bx bx-category",
+        "available": true,
+        "link": "/1/jenisarmada",
+        "roles": ["1"]
+      }
+    ]
+  }
+]

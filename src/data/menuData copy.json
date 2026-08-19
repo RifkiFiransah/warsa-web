@@ -1,0 +1,369 @@
+[
+  {
+    "header": "Dashboard",
+    "items": [
+      {
+        "text": "Dashboard",
+        "icon": "bx bx-home",
+        "available": true,
+        "link": "/1/dashboard",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Profile",
+    "items": [
+      {
+        "text": "Nama Lengkap",
+        "icon": "bx bx-user",
+        "available": true,
+        "link": "/1/profile",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Kantor dan Karyawan",
+    "items": [
+      {
+        "text": "Kantor",
+        "icon": "bx bx-building-house",
+        "available": true,
+        "link": "/1/kantor",
+        "roles": ["1"]
+      },
+      {
+        "text": "Driver",
+        "icon": "bx bx-id-card",
+        "available": true,
+        "link": "/1/driver",
+        "roles": ["1"]
+      },
+      {
+        "text": "Non Driver",
+        "icon": "bx bx-group",
+        "available": true,
+        "link": "/1/nondriver",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Inventori dan Maintenance",
+    "items": [
+      {
+        "text": "Jenis Sparepart",
+        "icon": "bx bx-category",
+        "available": true,
+        "link": "/1/sparepart",
+        "roles": ["1"]
+      },
+      {
+        "text": "Sparepart",
+        "icon": "bx bx-cog",
+        "available": true,
+        "link": "/1/detailsparepart",
+        "roles": ["1"]
+      },
+      {
+        "text": "Jenis Maintenance",
+        "icon": "bx bx-list-ul",
+        "available": true,
+        "link": "/1/jenismaintenance",
+        "roles": ["1"]
+      },
+      {
+        "text": "Maintenance",
+        "icon": "bx bx-wrench",
+        "available": true,
+        "link": "/1/maintenance",
+        "roles": ["1"]
+      },
+      {
+        "text": "Pergantian Sparepart",
+        "icon": "bx bx-refresh",
+        "available": true,
+        "link": "/1/penggantiansparepart",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Vendor dan Armada",
+    "items": [
+      {
+        "text": "Vendor",
+        "icon": "bx bx-briefcase",
+        "available": true,
+        "link": "/1/vendor",
+        "roles": ["1"]
+      },
+      {
+        "text": "Jenis Armada",
+        "icon": "bx bx-category",
+        "available": true,
+        "link": "/1/jenisarmada",
+        "roles": ["1"]
+      },
+      {
+        "text": "Rumus Perhitungan",
+        "icon": "bx bx-calculator",
+        "available": true,
+        "link": "/1/rumusperhitungan",
+        "roles": ["1"]
+      },
+      {
+        "text": "Armada",
+        "icon": "bx bxs-truck",
+        "available": true,
+        "link": "/1/armada",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Mitra dan Pekerjaan",
+    "items": [
+      {
+        "text": "Mitra",
+        "icon": "bx bx-user-plus",
+        "available": true,
+        "link": "/1/mitra",
+        "roles": ["1"]
+      },
+      {
+        "text": "Jenis Pekerjaan",
+        "icon": "bx bx-category",
+        "available": true,
+        "link": "/1/jenispekerjaan",
+        "roles": ["1"]
+      },
+      {
+        "text": "Pekerjaan",
+        "icon": "bx bx-task",
+        "available": true,
+        "link": "/1/pekerjaan",
+        "roles": ["1"]
+      },
+      {
+        "text": "Working Order",
+        "icon": "bx bx-clipboard",
+        "available": true,
+        "link": "/1/wo",
+        "roles": ["1"]
+      },
+      {
+        "text": "Riwayat Working Order",
+        "icon": "bx bx-history",
+        "available": true,
+        "link": "/1/riwayatwo",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Pembayaran dan Invoice",
+    "items": [
+      {
+        "text": "Jenis Pembayaran",
+        "icon": "bx bx-category",
+        "available": true,
+        "link": "/1/jenispembayaran",
+        "roles": ["1"]
+      },
+      {
+        "text": "Pembayaran",
+        "icon": "bx bx-wallet",
+        "available": true,
+        "link": "/1/pembayaran",
+        "roles": ["1"]
+      },
+      {
+        "text": "Jenis Pemasukan Invoice",
+        "icon": "bx bx-list-ul",
+        "available": true,
+        "link": "/1/jenispemasukaninvoice",
+        "roles": ["1"]
+      },
+      {
+        "text": "Invoice",
+        "icon": "bx bx-receipt",
+        "available": true,
+        "link": "/1/invoice",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Logout",
+    "items": [
+      {
+        "text": "Logout",
+        "icon": "bx bx-log-out",
+        "available": true,
+        "link": "/1/logout",
+        "roles": ["1"]
+      }
+    ]
+  },
+  {
+    "header": "Dashboard",
+    "items": [
+      {
+        "text": "Dashboard",
+        "icon": "bx bx-home",
+        "available": true,
+        "link": "/2/dashboard",
+        "roles": ["2"]
+      }
+    ]
+  },
+  {
+    "header": "Kantor dan Karyawan",
+    "items": [
+      {
+        "text": "Kantor",
+        "icon": "bx bx-building-house",
+        "available": true,
+        "link": "/2/kantor",
+        "roles": ["2"]
+      },
+      {
+        "text": "Driver",
+        "icon": "bx bx-id-card",
+        "available": true,
+        "link": "/2/driver",
+        "roles": ["2"]
+      },
+      {
+        "text": "Non Driver",
+        "icon": "bx bx-group",
+        "available": true,
+        "link": "/2/nondriver",
+        "roles": ["2"]
+      }
+    ]
+  },
+  {
+    "header": "Vendor dan Armada",
+    "items": [
+      {
+        "text": "Vendor",
+        "icon": "bx bx-briefcase",
+        "available": true,
+        "link": "/2/vendor",
+        "roles": ["2"]
+      },
+      {
+        "text": "Jenis Armada",
+        "icon": "bx bx-category",
+        "available": true,
+        "link": "/2/jenisarmada",
+        "roles": ["2"]
+      },
+      {
+        "text": "Rumus Perhitungan",
+        "icon": "bx bx-calculator",
+        "available": true,
+        "link": "/2/rumusperhitungan",
+        "roles": ["2"]
+      },
+      {
+        "text": "Armada",
+        "icon": "bx bxs-truck",
+        "available": true,
+        "link": "/2/armada",
+        "roles": ["2"]
+      }
+    ]
+  },
+  {
+    "header": "Mitra dan Pekerjaan",
+    "items": [
+      {
+        "text": "Mitra",
+        "icon": "bx bx-user-plus",
+        "available": true,
+        "link": "/2/mitra",
+        "roles": ["2"]
+      },
+      {
+        "text": "Jenis Pekerjaan",
+        "icon": "bx bx-category",
+        "available": true,
+        "link": "/2/jenispekerjaan",
+        "roles": ["2"]
+      },
+      {
+        "text": "Pekerjaan",
+        "icon": "bx bx-task",
+        "available": true,
+        "link": "/2/pekerjaan",
+        "roles": ["2"]
+      },
+      {
+        "text": "Working Order",
+        "icon": "bx bx-clipboard",
+        "available": true,
+        "link": "/2/wo",
+        "roles": ["2"]
+      }
+    ]
+  },
+  {
+    "header": "Logout",
+    "items": [
+      {
+        "text": "Logout",
+        "icon": "bx bx-log-out",
+        "available": true,
+        "link": "/2/logout",
+        "roles": ["2"]
+      }
+    ]
+  },
+  {
+    "header": "Dashboard",
+    "items": [
+      {
+        "text": "Dashboard",
+        "icon": "bx bx-home",
+        "available": true,
+        "link": "/8/dashboard",
+        "roles": ["8"]
+      }
+    ]
+  },
+   {
+    "header": "Pekerjaan dan Working Order",
+    "items": [
+      {
+        "text": "Pekerjaan",
+        "icon": "bx bx-task",
+        "available": true,
+        "link": "/8/pekerjaan",
+        "roles": ["8"]
+      },
+      {
+        "text": "Working Order",
+        "icon": "bx bx-clipboard",
+        "available": true,
+        "link": "/8/wo",
+        "roles": ["8"]
+      }
+    ]
+  },
+  {
+    "header": "Logout",
+    "items": [
+      {
+        "text": "Logout",
+        "icon": "bx bx-log-out",
+        "available": true,
+        "link": "/8/logout",
+        "roles": ["8"]
+      }
+    ]
+  }
+]

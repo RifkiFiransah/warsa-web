@@ -1,0 +1,76 @@
+/* Leaflet main CSS */
+@import "leaflet/dist/leaflet.css";
+
+/* Leaflet Routing Machine CSS */
+@import "leaflet-routing-machine/dist/leaflet-routing-machine.css";
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+body.auth {
+  background-image: url("/assets/img/illustrations/loginbg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.absen-hadir {
+  background: #d1e7dd !important;
+  color: #0f5132 !important;
+  border-radius: 50%;
+}
+
+.absen-izin {
+  background: #fff3cd !important;
+  color: #664d03 !important;
+  border-radius: 50%;
+}
+
+.absen-alpha {
+  background: #f8d7da !important;
+  color: #842029 !important;
+  border-radius: 50%;
+}
+
+

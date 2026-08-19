@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  petro-web:
+    build: .
+    container_name: wms-container
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    networks:
+      - deploy_network
+
+networks:
+  deploy_network:
+    driver: bridge
+
