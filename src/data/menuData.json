@@ -7,7 +7,7 @@
         "icon": "bx bx-home",
         "available": true,
         "link": "/1/dashboard",
-        "roles": ["1"]
+        "roles": ["1", "2", "3", "4"]
       }
     ]
   },
@@ -19,21 +19,21 @@
         "icon": "bx bx-purchase-tag",
         "available": true,
         "link": "/1/categories",
-        "roles": ["1"]
+        "roles": ["1", "2"]
       },
       {
         "text": "Lokasi Gudang / Rak",
         "icon": "bx bx-server",
         "available": true,
         "link": "/1/locations",
-        "roles": ["1"]
+        "roles": ["1", "2"]
       },
       {
         "text": "Katalog Barang",
         "icon": "bx bx-category",
         "available": true,
         "link": "/1/items",
-        "roles": ["1"]
+        "roles": ["1", "2"]
       }
     ]
   },
@@ -45,7 +45,7 @@
         "icon": "bx bx-log-in-circle",
         "available": true,
         "link": "/1/inbound",
-        "roles": ["1"]
+        "roles": ["1", "2", "3"]
       }
     ]
   },
@@ -57,7 +57,7 @@
         "icon": "bx bx-transfer-alt",
         "available": true,
         "link": "/1/exchange-request",
-        "roles": ["1"]
+        "roles": ["1", "2", "3"]
       }
     ]
   },
@@ -69,21 +69,14 @@
         "icon": "bx bx-data",
         "available": true,
         "link": "/1/inventories",
-        "roles": ["1"]
+        "roles": ["1", "2", "3", "4"]
       },
       {
         "text": "Sesi Stock Opname",
         "icon": "bx bx-scan",
         "available": true,
         "link": "/1/opname",
-        "roles": ["1"]
-      },
-      {
-        "text": "Log Transaksi (Mutasi)",
-        "icon": "bx bx-history",
-        "available": true,
-        "link": "/1/transactions",
-        "roles": ["1"]
+        "roles": ["1", "2", "3", "4"]
       }
     ]
   },
@@ -95,7 +88,7 @@
         "icon": "bx bx-log-out",
         "available": true,
         "link": "/1/logout",
-        "roles": ["1"]
+        "roles": ["1", "2", "3", "4"]
       }
     ]
   }

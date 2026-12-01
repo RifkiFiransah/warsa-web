@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import AddPage from "./addPage";
 import DetailPage from "./detailPage";
 import axios from "axios";
-import DataTable from "react-data-table-component";
+import DataTable from "../../../lib/DataTable";
 import { jsPDF } from "jspdf";
 import QRCode from "qrcode";
 import Swal from "sweetalert2";

@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
-import DataTable from "react-data-table-component";
+import DataTable from "../../../lib/DataTable";
 import Swal from "sweetalert2";
 import AddPage from "./addPage";
 import DetailPage from "./detailPage";

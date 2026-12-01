@@ -17,9 +17,23 @@ const Navbar = () => {
     }))
     .filter((section) => section.items.length > 0);
 
+  const normalizedCurrentPath = location.pathname
+    .split("/")
+    .filter(Boolean)
+    .slice(1)
+    .join("/");
+
   const foundItem = filteredMenu
     .flatMap((section) => section.items)
-    .find((item) => item.link && item.link.includes(currentPath));
+    .find((item) => {
+      if (!item.link) return false;
+      const normalizedItemPath = item.link
+        .split("/")
+        .filter(Boolean)
+        .slice(1)
+        .join("/");
+      return normalizedItemPath === normalizedCurrentPath;
+    });
 
   if (foundItem) {
     selectedMenuText = foundItem.text;

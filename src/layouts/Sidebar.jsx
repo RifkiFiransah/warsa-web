@@ -34,16 +34,22 @@ const Sidebar = ({ userRole }) => {
     });
   };
 
+  const withRoleLink = (link) => {
+    if (!link) return link;
+    return link.replace(/^\/1(?=\/|$)/, `/${userRole}`);
+  };
+
   const filteredMenu = menuData
     .map((section) => ({
       ...section,
       items: section.items
         .filter((item) => !item.roles || item.roles.includes(userRole))
         .map((item) => {
+          const roleLink = withRoleLink(item.link);
           if (section.header === "Profile" && item.text === "Nama Lengkap") {
-            return { ...item, text: namaUser };
+            return { ...item, link: roleLink, text: namaUser };
           }
-          return item;
+          return { ...item, link: roleLink };
         }),
     }))
     .filter((section) => section.items.length > 0);

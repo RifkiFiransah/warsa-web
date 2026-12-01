@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import AddPage from "./addPage";
 import DetailPage from "./detailPage";
 import axios from "axios";
-import DataTable from "react-data-table-component";
+import DataTable from "../../../lib/DataTable";
 import { format } from "date-fns";
 import { id } from "date-fns/locale";
 

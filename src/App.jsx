@@ -29,6 +29,8 @@ function App() {
   const isLayoutPath =
     location.pathname.startsWith("/1") ||
     location.pathname.startsWith("/2") ||
+    location.pathname.startsWith("/3") ||
+    location.pathname.startsWith("/4") ||
     location.pathname.startsWith("/8");
 
   const layoutNeeded = !isAuthPath && isLayoutPath;
