@@ -2,14 +2,11 @@ import React from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import menuData from "../data/menuData.json";
 import Swal from "sweetalert2";
-import axios from "axios";
 
 const Sidebar = ({ userRole }) => {
   const location = useLocation();
   const path = location.pathname;
-  const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
   const namaUser = localStorage.getItem("nama_lengkap") || "Profil Saya";
-  const id_user = localStorage.getItem("id_user") || 0;
 
   const handleLogout = () => {
     Swal.fire({
@@ -21,13 +18,6 @@ const Sidebar = ({ userRole }) => {
       cancelButtonText: "Batal",
     }).then((result) => {
       if (result.isConfirmed) {
-        let token = localStorage.getItem("token");
-        const payload = {
-          is_active: 0,
-        };
-        axios.put(`${API_BASE_URL}/user/${id_user}`, payload, {
-          headers: { Authorization: token },
-        });
         localStorage.clear();
         window.location.href = "/";
       }
